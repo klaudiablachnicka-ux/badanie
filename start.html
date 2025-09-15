@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Badanie ankietowe</title>
+  <script>
+    // Lista Twoich linków
+    var urls = [
+      "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kuPA24-YSUuuT716ek9PiKRz0dKpUORGoHKlHbovHYFUMjhaM1I3WEtITExTMUZHWE5IQkNZRVlRQS4u",
+      "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kuPA24-YSUuuT716ek9PiKRz0dKpUORGoHKlHbovHYFURTA3MEpWME5MNU84NjhEM1MzSDY0U1BYUS4u",
+      "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kuPA24-YSUuuT716ek9PiKRz0dKpUORGoHKlHbovHYFUOExFMlBTQVo3UDk3WVE4NkZPMlRZTU83TS4u"
+    ];
+
+    // Losowy wybór linku
+    var randomUrl = urls[Math.floor(Math.random() * urls.length)];
+
+    // Automatyczne przekierowanie
+    window.location.replace(randomUrl);
+  </script>
+</head>
+<body>
+  <p>Trwa przekierowywanie do ankiety...</p>
+</body>
+</html>
